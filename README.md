@@ -1,28 +1,26 @@
-# Awesome Dart [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Dart
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Server-Side & Web Frameworks](#server-side-web-frameworks)
+- [Databases & Persistence](#databases-persistence)
+- [Code Generation & Metaprogramming](#code-generation-metaprogramming)
+- [Asynchronous & Native Interop](#asynchronous-native-interop)
+  - [Concurrency & Async Utilities](#concurrency-async-utilities)
+  - [Foreign Function Interface (FFI)](#foreign-function-interface-ffi)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for Dart, server-side Dart frameworks, web engines, database drivers, state management libraries, code generation toolkits, and FFI interop.
 
 Dart is a client-optimized, object-oriented, strongly typed language developed by Google. Engineered for multi-platform development across mobile, web, desktop, and backend systems, it features sound null safety, isolate-based concurrency, Ahead-Of-Time (AOT) compilation to native code, and Just-In-Time (JIT) execution with hot reload. This list is intended for mobile developers, backend engineers, web developers, and system architects building with Dart.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Server-Side & Web Frameworks](#server-side--web-frameworks)
-- [Databases & Persistence](#databases--persistence)
-- [Code Generation & Metaprogramming](#code-generation--metaprogramming)
-- [Asynchronous & Native Interop](#asynchronous--native-interop)
-  - [Concurrency & Async Utilities](#concurrency--async-utilities)
-  - [Foreign Function Interface (FFI)](#foreign-function-interface-ffi)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Server-Side & Web Frameworks
 
@@ -84,4 +82,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
