@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for Dart, server-side Dart frameworks, web engines, database drivers, state management libraries, code generation toolkits, and FFI interop.
 
 Dart is a client-optimized, object-oriented, strongly typed language developed by Google. Engineered for multi-platform development across mobile, web, desktop, and backend systems, it features sound null safety, isolate-based concurrency, Ahead-Of-Time (AOT) compilation to native code, and Just-In-Time (JIT) execution with hot reload. This list is intended for mobile developers, backend engineers, web developers, and system architects building with Dart.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -69,10 +69,10 @@ Utilities for handling event streams, isolate management, C/C++ native bindings,
 
 ## Related Awesome Lists
 
-- [Awesome Functional Programming](https://github.com/brandonhimpfen/awesome-functional-programming) — Purely functional concepts, immutability, type systems, and lambda calculus.
-- [Awesome Java](https://github.com/brandonhimpfen/awesome-java) — High-performance JVM libraries, concurrency toolkits, and object-oriented frameworks.
-- [Awesome JavaScript](https://github.com/brandonhimpfen/awesome-javascript) — JS runtimes, asynchronous patterns, bundlers, and web engines.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
+- [Awesome Functional Programming](https://github.com/awelist/awesome-functional-programming) — Purely functional concepts, immutability, type systems, and lambda calculus.
+- [Awesome Java](https://github.com/awelist/awesome-java) — High-performance JVM libraries, concurrency toolkits, and object-oriented frameworks.
+- [Awesome JavaScript](https://github.com/awelist/awesome-javascript) — JS runtimes, asynchronous patterns, bundlers, and web engines.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
 
 ## Contribute
 
